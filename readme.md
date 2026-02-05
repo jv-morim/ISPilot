@@ -62,3 +62,4 @@ ISPilot/
 ├── modelGroq.py
 ├── modelOpenai.py
 ├── README.md
+├── requirements.txt

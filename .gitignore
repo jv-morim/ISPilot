@@ -17,3 +17,6 @@ __pycache__/
 
 # Sistema
 .DS_Store
+
+# Utilitários de teste
+test_query.py

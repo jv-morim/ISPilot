@@ -3,3 +3,6 @@ langchain-openai
 langchain-groq
 python-dotenv
 langchain-community
+pdfplumber
+pinecone
+sentence_transformers
